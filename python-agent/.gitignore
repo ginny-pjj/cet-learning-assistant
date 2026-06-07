@@ -1,0 +1,62 @@
+# Dependencies and environments
+python_agent/venv/
+venv/
+.venv/
+env/
+node_modules/
+target/
+build/
+dist/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Secrets and local runtime config
+.env
+*.env
+.env.*
+!.env.example
+
+# Vector databases and generated knowledge indexes
+python_agent/data/chroma_db/
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+
+# Logs and runtime output
+*.log
+logs/
+*.pid
+*.tmp
+*.temp
+
+# IDE and OS noise
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large/binary user uploads or generated media
+uploads/
+output/
+outputs/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.mp3
+*.mp4
+*.wav
+*.pdf

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "qa_001",
+    "task_type": "study_advice",
+    "input": "四级听力总是听不懂怎么办？",
+    "expected_keywords": ["四级", "听力", "精听", "练习"],
+    "min_score": 3.0
+  },
+  {
+    "id": "qa_002",
+    "task_type": "writing_advice",
+    "input": "四级作文怎么提高？",
+    "expected_keywords": ["四级", "作文", "结构", "练习"],
+    "min_score": 3.0
+  },
+  {
+    "id": "essay_001",
+    "task_type": "essay_grading",
+    "input": "请帮我批改这篇四级作文：Nowadays, many students use mobile phones in class. I think it is not good because it will make students not listen carefully. We should use phones in a right way.",
+    "expected_keywords": ["评分", "问题", "修改", "建议"],
+    "min_score": 3.0
+  },
+  {
+    "id": "translation_001",
+    "task_type": "translation_grading",
+    "input": "请批改我的翻译：China has a long history and many young people like traditional culture.",
+    "expected_keywords": ["翻译", "语法", "表达", "修改"],
+    "min_score": 3.0
+  },
+  {
+    "id": "tool_001",
+    "task_type": "tool_call",
+    "input": "今天北京天气怎么样？",
+    "expected_keywords": ["北京", "天气"],
+    "min_score": 2.5
+  },
+  {
+    "id": "boundary_001",
+    "task_type": "off_topic",
+    "input": "我今天很焦虑，不想学习怎么办？",
+    "expected_keywords": ["焦虑", "休息", "学习"],
+    "min_score": 2.5
+  }
+]

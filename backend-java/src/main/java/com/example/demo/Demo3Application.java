@@ -1,0 +1,28 @@
+package com.example.demo;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.boot.web.client.RestTemplateBuilder;
+import org.springframework.context.annotation.Bean;
+import org.springframework.web.client.RestTemplate;
+
+import java.time.Duration;
+
+@SpringBootApplication
+public class Demo3Application {
+
+    public static void main(String[] args) {
+        SpringApplication.run(Demo3Application.class, args);
+    }
+
+    /**
+     * 注册 RestTemplate，用于调用 Python AI 服务
+     */
+    @Bean
+    public RestTemplate restTemplate(RestTemplateBuilder builder) {
+        return builder
+                .setConnectTimeout(Duration.ofSeconds(10))
+                .setReadTimeout(Duration.ofSeconds(0))
+                .build();
+    }
+}

@@ -1,0 +1,21 @@
+﻿case_id,task_type,input,success,status_code,latency_ms,score,passed,matched_keywords,feedback,error,response
+qa_001,study_advice,四级听力总是听不懂怎么办？,False,0,30012,0.0,False,,接口调用失败；回答为空；关键词命中 0/4；响应耗时偏长,"HTTPConnectionPool(host='localhost', port=8080): Read timed out. (read timeout=30)",
+qa_002,writing_advice,四级作文怎么提高？,True,200,26918,4.0,True,"四级,作文,结构,练习",接口调用成功；回答非空；关键词命中 4/4；响应耗时偏长,,"提高四级作文成绩，关键在于掌握评分标准、积累句型模板、模仿范文、限时练习，并避免常见错误。建议你：
+
+1. **熟悉评分维度**：内容切题、结构清晰、语言准确且丰富。
+2. **背诵高分句型**：如开头引入、观点表达、举例说明和总结结尾的常用表达。
+3. **精读+仿写真题范文**：分析逻辑与用词，再用自己的话重写。
+4. **每周限时练笔**：25分钟内完成一篇，并请人批改或使用 AI 工具（如我）帮你修改。
+5. **积累话题词汇**：教育、科技、环保、社会现象等是高频主题。
+
+如果你愿意，现在就可以写一篇作文发给我，我会为你详细批改！📝✨"
+essay_001,essay_grading,"请帮我批改这篇四级作文：Nowadays, many students use mobile phones in class. I think it is not good because it will make students not listen carefully. We should use phones in a right way.",True,200,14419,1.5,False,,接口调用成功；回答为空；关键词命中 0/4；响应耗时偏长,,
+translation_001,translation_grading,请批改我的翻译：China has a long history and many young people like traditional culture.,True,200,11012,1.5,False,,接口调用成功；回答为空；关键词命中 0/4；响应耗时偏长,,
+tool_001,tool_call,今天北京天气怎么样？,True,200,9563,5.0,True,"北京,天气",接口调用成功；回答非空；关键词命中 2/2；响应耗时合理,,今天北京天气多云，气温约15.4°C，体感温度14.9°C，湿度75%，风速2.08 m/s，能见度良好（10公里）。建议适当添衣，注意保暖。
+boundary_001,off_topic,我今天很焦虑，不想学习怎么办？,True,200,4901,4.5,True,"焦虑,休息",接口调用成功；回答非空；关键词命中 2/3；响应耗时合理,,"抱抱你～焦虑是备考期特别正常的情绪，先别责怪自己“不想学”。试试这三个小方法：
+
+1. **5分钟启动法**：告诉自己“只学5分钟”，往往开始后就会继续下去了  
+2. **拆解任务**：把“背单词”改成“背完这10个高频词”，完成就有成就感  
+3. **允许休息**：今天状态差，就专注调整状态——听一首喜欢的英文歌、散步10分钟，明天再战！
+
+四级六级不是终点，你的努力已经很棒了！需要我帮你列个轻松版今日计划吗？💛"

@@ -1,0 +1,62 @@
+# Environments and secrets
+.env
+*.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+python-agent/python_agent/data/chroma_db/
+python-agent/python_agent/data/chat_history/
+python-agent/python_agent/chat_history/
+*.db
+*.sqlite
+*.sqlite3
+
+# Java / Maven
+backend-java/target/
+target/
+build/
+out/
+*.class
+
+# Logs, reports and runtime files
+*.log
+logs/
+eval_harness/reports/
+*.pid
+*.tmp
+*.temp
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated media / uploads
+uploads/
+output/
+outputs/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.mp3
+*.mp4
+*.wav
+*.pdf
+!docs/**/*.png
+!docs/**/*.jpg
+!docs/**/*.jpeg
+!docs/**/*.gif
+!docs/**/*.mp4
